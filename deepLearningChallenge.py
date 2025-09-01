@@ -1,3 +1,7 @@
+#colab에서 아랫부분 주석 해제 후 런타임 A100 GPU로 돌림, parquet 파일은 구글 drive에서 가져옴 
+#라이브러리 모두 최신 버전에서 돌아가는거 확인
+#!pip install -U bitsandbytes peft transformers accelerate datasets --quiet
+
 import torch
 from datasets import Dataset, load_from_disk
 import pandas as pd
